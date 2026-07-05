@@ -38,6 +38,8 @@ while True:
     current_data = generate_heart_rate()
     print(current_data)
     
+    
+    
     # 2. حفظ البيانات (هذا السطر هو الذي سيُنشئ الملف)
     save_data(current_data)
     
